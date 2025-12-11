@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 ¡Un Regalo de Navidad para Ti! 💖</title>
+    <style>
+        /* (CSS se mantiene similar para el fondo, estrellas, y contenedores) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a80000, #ff4d4d);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .star {
+            position: absolute;
+            background-color: #fff;
+            border-radius: 50%;
+            animation: twinkle 1.5s infinite ease-in-out alternate;
+            opacity: 0;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1); }
+            100% { opacity: 0; transform: scale(0.5); }
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            padding: 40px 60px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+            max-width: 700px;
+            border: 5px solid #ffd700;
+            animation: bounceIn 1s ease-out;
+            position: relative;
+            z-index: 10;
+            min-height: 400px; /* Asegura un espacio base para la transición */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.1); opacity: 1; }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); }
+        }
+
+        h1 {
+            color: #ffd700;
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        #regalo-btn {
+            background-color: #008000;
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.5em;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        #regalo-btn:hover {
+            background-color: #006400;
+            transform: scale(1.05);
+        }
+
+        /* Contenedores de mensajes */
+        .mensaje-contenido {
+            margin-top: 30px;
+            font-size: 1.3em;
+            line-height: 1.8;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            border: 2px dashed #adff2f;
+            min-height: 180px; /* Mantiene la altura consistente */
+            display: none; /* Oculto inicialmente */
+            animation: fadeIn 1s ease-out;
+            width: 90%;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Piedra de Pingüino Interactiva */
+        #piedra-pinguino {
+            display: none;
+            margin-top: 25px;
+            cursor: pointer;
+            font-size: 2.5em;
+            color: #ff0000;
+            animation: pulse 1.5s infinite;
+        }
+
+        #piedra-pinguino span {
+            font-size: 0.8em;
+            vertical-align: top;
+            margin-left: 10px;
+            color: #ffd700;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Estilos del segundo mensaje */
+        #mensaje-secreto-2 {
+            border: 2px solid #ff4500;
+            background-color: rgba(50, 0, 0, 0.5); /* Fondo más oscuro para distinguir */
+        }
+        
+        .dedicatoria-especial {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #adff2f;
+        }
+
+        .firma {
+            margin-top: 40px;
+            font-size: 1.1em;
+            font-style: italic;
+            color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>¡UN REGALO DE NAVIDAD MUY ESPECIAL!</h1>
+        <p id="instruccion-inicial">Mi amor, haz clic en el botón para descubrir lo que este regalo guarda para ti...</p>
+
+        <button id="regalo-btn">🎁 Abrir el Regalo 🎁</button>
+
+        <div id="mensaje-secreto-1" class="mensaje-contenido">
+            <p>
+                En esta Navidad, mi deseo más grande ya está cumplido: <span style="color:#ff0000;">💖 Eres tú 💖</span>.
+            </p>
+            <p>
+                Cada momento contigo es el mejor regalo que la vida me ha dado.
+                Quiero que sepas que te amo con cada fibra de mi ser, hoy y siempre.
+                Eres la magia de mi Navidad y la felicidad de mis días.
+            </p>
+        </div>
+        
+        <div id="piedra-pinguino" title="Haz clic para ver la promesa">
+            🐧💍 <span>¿Quieres más?</span>
+        </div>
+
+        <div id="mensaje-secreto-2" class="mensaje-contenido">
+            <h2>¡Claro que hay más! (Una Promesa de Pingüinitos)</h2>
+            <p>
+                Quiero que nuestro amor sea fiel y con un amor duradero dando el inicio de nuestras vidas juntos
+            </p>
+            <p>
+                Deseo que nuestras vidas siempre permanezcan juntas al igual que los pinguinitos cuando encuentran al amor verdero
+            </p>
+            <p class="dedicatoria-especial">
+                ¡Te amo mucho mi brujita! 🌙✨
+            </p>
+            <p class="firma">Con todo mi amor,<br>Chris</p>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript para la doble interactividad y transición
+        document.getElementById('regalo-btn').addEventListener('click', function() {
+            // Esconde todo lo que va antes del primer mensaje
+            document.getElementById('instruccion-inicial').style.display = 'none';
+            this.style.display = 'none'; 
+            
+            // Muestra el primer mensaje
+            document.getElementById('mensaje-secreto-1').style.display = 'block';
+            
+            // Muestra el botón de la segunda interacción (el pingüino)
+            document.getElementById('piedra-pinguino').style.display = 'block';
+        });
+
+        document.getElementById('piedra-pinguino').addEventListener('click', function() {
+            // Oculta el primer mensaje y el pingüino
+            document.getElementById('mensaje-secreto-1').style.display = 'none';
+            this.style.display = 'none';
+
+            // Muestra el segundo mensaje (simulando un nuevo apartado)
+            document.getElementById('mensaje-secreto-2').style.display = 'block';
+        });
+
+        // Generar estrellas aleatorias (Se mantiene)
+        for (let i = 0; i < 30; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.width = Math.random() * 3 + 2 + 'px';
+            star.style.height = star.style.width;
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            document.body.appendChild(star);
+        }
+    </script>
+
+</body>
+</html>
